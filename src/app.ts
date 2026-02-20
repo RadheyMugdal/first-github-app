@@ -28,7 +28,7 @@ app.get(
 // add your routers
 
 app.use("/auth", authRouter);
-
+//comment
 //error-handler middleware
 app.use(errorHandler);
 
